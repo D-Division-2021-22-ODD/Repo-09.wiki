@@ -17,6 +17,8 @@
 |5| Sensing the damaged and sorting out| examine the plant|
 |||capture fruit details|
 
+## ## Function tree
+
 
 |6| GPS Technology| Control from any corner|
 |7| Stop| Turn off the device|
