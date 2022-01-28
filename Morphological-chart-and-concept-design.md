@@ -24,3 +24,16 @@
 
 https://photos.app.goo.gl/PmkHZRFK36McEFbL8
 
+## 3.2 MORPHOLOGICAL CHART;
+
+|SI no| Subfunctions| Means 1| Means 2| Means 3| 
+|-----|-------------|--------|--------|--------|
+|1|Accept the response| switch| sensors| mobile app| 
+|2|Display the response| LED screen| LED lights| Buzzer|
+|3|Determine the ripeness| LED lights| infrared sensors| stereovision cameras|
+|4|picking one at a time| pincers| claws| rubber claws| 
+|5| cut the fruit off stem| razor|knives| sharp witted objects| 
+|6|Holder| mechanical arm| edge clamping| gripper belt|
+|7| Movement of speed| DC motor| stepper motor| servo motor|
+|8| Sorting and collecting| sensors| remote controlled| computer vision |
+|9| completion indicator| LED indicator| remote control| auto-off|
