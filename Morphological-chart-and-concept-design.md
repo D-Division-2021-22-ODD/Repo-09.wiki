@@ -37,3 +37,5 @@ https://photos.app.goo.gl/PmkHZRFK36McEFbL8
 |7| Movement of speed| DC motor| stepper motor| servo motor|
 |8| Sorting and collecting| sensors| remote controlled| computer vision |
 |9| completion indicator| LED indicator| remote control| auto-off|
+
+## 3.3 DESIGNS;
