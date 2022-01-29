@@ -4,7 +4,7 @@
 
 |SI NO.| Questions| Answer| Objective| Function| Constraint|
 |------|----------|-------|----------|---------|-----------|
-|1|What should be the purpose?|Harvesting, sorting and collecting|||Yes|
+|1|What should be the purpose?|Harvesting and collecting|||Yes|
 |2|what is your budget?|Less than Rs.5000||Yes||
 |3|Should the machine be automatic or semi automatic?| Semi automatic|Yes|||
 |4|Should the machine be user friendly?|Yes|Yes|||
@@ -17,7 +17,7 @@
 |11|Should the project be user safe?| Yes, work safety should be ensured||Yes||
 |12|What should be the deadline for completing the model?| 90 days||| Yes|
 |13|What should be the work limit of the machine?| 12 hours per day||| Yes|
-|14|What are the other things to ensure?|Machine should be controlled through any corner|| Yes||
+|14|What are the other things to ensure?|Machine should be handy and easy to use ||Yes||
 
 ## 1.2 Identifying Client's Objectives
 
