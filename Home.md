@@ -1,8 +1,4 @@
-# 1.Need Statement
-
-An Agribot is something that can be used for harvesting and collecting fruits. It is made for the ease of farmers so that the harvesting and collecting  which needs a lot of attentions and manual labour is done easly and with accuracy. 
-
-#  2. Pertinent Information gathering
+#  1. Pertinent Information gathering
 ## TEAM INFORMATION
 |SI NO|Student Name|Student USN|Roll No.|
 |-----|------------|-----------|--------|
