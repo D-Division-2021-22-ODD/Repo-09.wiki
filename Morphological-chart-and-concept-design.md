@@ -5,9 +5,7 @@
 |1|Accept response from user| Accept response|
 |||Displaying the response|
 |||Start the machine|
-|2| Sense the fruits| Look for the lustre|
-|||Determine the ripeness|
-|||Pick fruits without damaging|
+|2| Sense the fruits|Pick fruits without damaging|
 |||Moves inside the vines|
 |3| Picking one at a time| Specific time limit to pick|
 |||Cut the fruit off the stem|
@@ -35,5 +33,10 @@ https://photos.app.goo.gl/PmkHZRFK36McEFbL8
 |5| cut the fruit off stem| razor|knives| sharp witted objects| 
 |6|Holder| mechanical arm| edge clamping| gripper belt|
 |7| Movement of speed| DC motor| stepper motor| servo motor|
-|8| Sorting and collecting| sensors| remote controlled| computer vision |
+|8| Collecting| sensors| remote controlled| computer vision |
 |9| completion indicator| LED indicator| remote control| auto-off|
+
+
+## Designs:
+
+### Design 1:
