@@ -1,8 +1,8 @@
-# 2.Need Statement
+# 1.Need Statement
 
 An Agribot that can be used for harvesting and collecting machine. It is made for the farmers so that the harvesting which needs lots of attentions and manual labour is done easly and with accuracy. 
 
-#  1. Pertinent Information gathering
+#  2. Pertinent Information gathering
 ## TEAM INFORMATION
 |SI NO|Student Name|Student USN|Roll No.|
 |-----|------------|-----------|--------|
