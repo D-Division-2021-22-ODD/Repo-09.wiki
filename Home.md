@@ -14,3 +14,12 @@ Thousands of robotic harvesting machines are in a place worldwide, and mobile bo
 The goal of this module is to move from defning the problem to designing a solution. We begin by learning about the exploration phase, and we will exit this phase with a number of design concepts for peer review. We also learn how to decompose a design to evaluate its overall function, and essential process in creating good design essential to the life of our design. Finally, we learn how to critically examine past design artifacts to inform our current concepts so that we can sensibly differentiate our product.
 
 From this we build trust among our team mates. which also helps in the personality development and with individual self confidence and coordination among us.
+
+
+## About harvesting and collecting machine
+It is a robotic machine which is used by farmers in harvesting and collecting the vegetables to reduce manual labour. we use arduino and proximity sensor often emits a beam of electromagnetic radiation (infrared, for instance), and looks for changes in the field or return signal.
+Proximity sensors can have a high reliability and long functional life because of the absence of mechanical parts and lack f physical contact between the sensor and the sensed objects.
+
+## Working principle: 
+The main area of application of robots in agriculture today is at the harvesting stage .Fruit picking robots are designed to replace human labour.
+Harvesting requires lots of time and efforts too. So the technology is developed for the farmers so that less time is required and accuracy for harvesting. Machine mechanism is simple, works on D.C. motor, arduino, proximity sensor, ultrasonic sensor. where ultrasonic sensor and proximity sensor helps to detect the fruit and after sensing it the fruit is plucked using the clip and kept in the box. In most cases, a lot of factors have to be considered (e.g., the size and color of the fruit to be picked) before the commencement of a task.   
