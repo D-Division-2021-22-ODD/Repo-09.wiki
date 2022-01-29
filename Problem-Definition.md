@@ -1,6 +1,5 @@
 # 1.Need Statement
-
-An Agribot is something that can be used for harvesting and collecting fruits. It is made for the ease of farmers so that the harvesting and collecting  which needs a lot of attentions and manual labour is done easly and with accuracy. 
+A harvesting and collecting bot which helps to reduce manual labor and generate more production with minor energy within a limited time.
 
 # 1.1 Question and Answer
 
@@ -13,7 +12,7 @@ An Agribot is something that can be used for harvesting and collecting fruits. I
 |3|Should the machine be automatic or semi automatic?| Semi automatic|Yes|||
 |4|Should the machine be user friendly?|Yes|Yes|||
 |5|What should be the size of the machine?|2 feet by 1.5 feet|Yes|||
-|6|How much maximum weight it should carry?| 60 to 70 kgs|||Yes|
+|6|How much maximum weight it should carry?|10 to 20 kgs|||Yes|
 |7|on what mode the machine should work?| Battery, motor or solar(based on expenses)|||Yes|
 |8|what should be the weight of the machine?|As light as possible, should be portable||| Yes|
 |9|What are the other features expected?| It should be a new and creative idea||Yes||
@@ -50,7 +49,7 @@ Step 1: Prepare a list of design constraints
 |SI NO.| Constraints|
 |------|------------|
 |1|The volume of the machine should be 2 feet by 1.5 feet|
-|2|The weight of the model should be 1 to 2 kgs|
+|2|The weight of the model should be 10 to 20 kgs|
 |3|The model should be completed within 90 days|
 |4|The budget of he model should be within Rs.5000|
 
