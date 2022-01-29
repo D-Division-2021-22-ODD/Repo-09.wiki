@@ -6,6 +6,8 @@
 |2|Shreya Vastrad|01FE21BAR051|459|
 |3|Ranjita Kiresur|01FE21BME095|434
 |4|Anees Ahmed|01FE21BME077|417|
+
+
 ## INTRODUCTION
 The trend toward using agribots is expected to increase exponentially to help alleviate a shortage of human farm labor.
 Today robots for fruit picking, collecting fruits and sorting have successfully done jobs that previously required human manual labor. 
@@ -17,9 +19,11 @@ From this we build trust among our team mates. which also helps in the personali
 
 
 ## About harvesting and collecting machine
-It is a robotic machine which is used by farmers in harvesting and collecting the vegetables to reduce manual labour. we use arduino and proximity sensor often emits a beam of electromagnetic radiation (infrared, for instance), and looks for changes in the field or return signal.
-Proximity sensors can have a high reliability and long functional life because of the absence of mechanical parts and lack f physical contact between the sensor and the sensed objects.
+So as we already know that machines tend to make our lives easier. They can actually carry out our tasks in a faster , quicker and more efficient way. So the aim of our model is to make the lives of farmer more easier and generate more production with minor energy within a limited time. Worker might be more dedicated to their work when they make use of machines like this. So we make use of things like arduino , variety of sensors, mechanisms to make our machine work.
+
 
 ## Working principle: 
-The main area of application of robots in agriculture today is at the harvesting stage .Fruit picking robots are designed to replace human labour.
-Harvesting requires lots of time and efforts too. So the technology is developed for the farmers so that less time is required and accuracy for harvesting. Machine mechanism is simple, works on D.C. motor, arduino, proximity sensor, ultrasonic sensor. where ultrasonic sensor and proximity sensor helps to detect the fruit and after sensing it the fruit is plucked using the clip and kept in the box. In most cases, a lot of factors have to be considered (e.g., the size and color of the fruit to be picked) before the commencement of a task.   
+ Machine mechanism is simple, works on D.C. motor, arduino, proximity sensor, ultrasonic sensor. where ultrasonic sensor and proximity sensor helps to detect the fruit and after sensing it the fruit is plucked using the clip and kept in the box. So to begin with arduino when the connections as per the circuit diagram and upload the code to arduino. Once the power to the circuit is turned on, arduino is ready to accept the input from the remote or buttons. It also starts beeping with buzzers when any input is given through PWM signal. Then in the DC motor it turns electricity into motion by providing electromagnetic induction. Use of visual sensors and proximity sensors to detect the presence of nearby objects and for this it don't need any physical contact. Also pincers, claws, any robotic hand or linkage mechanisms can be used to pick out the fruit and cut it off from the stem. And displaying the directions and accepting the provided indicator to move inside the vines will be given through arduino. And at last there will be this auto-offing system which is operated through buttons and buzzers.
+
+
+https://www.arduino.cc/wiki/static/73702ee121860fa04c7f6db5bc77183b/5a190/circuit.png
