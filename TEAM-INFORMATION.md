@@ -1,4 +1,3 @@
-#  1. Pertinent Information gathering
 ## TEAM INFORMATION
 |SI NO|Student Name|Student USN|Roll No.|
 |-----|------------|-----------|--------|
@@ -26,4 +25,3 @@ So as we already know that machines tend to make our lives easier. They can actu
  Machine mechanism is simple, works on D.C. motor, arduino, proximity sensor, ultrasonic sensor. where ultrasonic sensor and proximity sensor helps to detect the fruit and after sensing it the fruit is plucked using the clip and kept in the box. So to begin with arduino when the connections as per the circuit diagram and upload the code to arduino. Once the power to the circuit is turned on, arduino is ready to accept the input from the remote or buttons. It also starts beeping with buzzers when any input is given through PWM signal. Then in the DC motor it turns electricity into motion by providing electromagnetic induction. Use of visual sensors and proximity sensors to detect the presence of nearby objects and for this it don't need any physical contact. Also pincers, claws, any robotic hand or linkage mechanisms can be used to pick out the fruit and cut it off from the stem. And displaying the directions and accepting the provided indicator to move inside the vines will be given through arduino. And at last there will be this auto-offing system which is operated through buttons and buzzers.
 
 
-https://www.arduino.cc/wiki/static/73702ee121860fa04c7f6db5bc77183b/5a190/circuit.png
